@@ -1890,7 +1890,7 @@ with gr.Blocks() as demo:
 
     #### ⭐ This webapp is provided freely to the research community — if you find it useful, please **star the repository on GitHub**! It costs nothing and helps us a lot.
 
-    If you use this tool in your research, please cite: *[Paper - soon to be published]*.
+    If you use this tool in your research, please cite: [our article in *Radiation Research*](https://radiation-research.kglmeridian.com/view/journals/rare/aop/article-10.1667-RADE-26-00049.1/article-10.1667-RADE-26-00049.1.xml).
 
     ✉️ **Contact:** Questions, bug reports, or feature requests — reach out at mark.arndt[at]kit.edu.
     """
